@@ -1,0 +1,7 @@
+case "$ACTION" in
+pre)
+	if [ -e /var/service/opentabletdriver ]; then
+		sv down opentabletdriver 2>/dev/null || true
+	fi
+	;;
+esac
