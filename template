@@ -10,6 +10,8 @@ short_desc="Open source, cross-platform, user-mode tablet driver"
 maintainer="JavierC <franckey@javierc.online>"
 license="GPL-3.0-or-later"
 homepage="https://opentabletdriver.net"
+nostrip=yes
+nodebug=yes
 wrksrc="${pkgname}-${version}"
 do_fetch(){
 	mkdir -p "${wrksrc}"
