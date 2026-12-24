@@ -1,7 +1,7 @@
 # Template file for 'opentabletdriver-nk'
 pkgname=opentabletdriver-nk
 version=0.6.7
-revision=1
+revision=2
 archs="x86_64"
 create_wrksrc=yes
 hostmakedepends="curl tar"
